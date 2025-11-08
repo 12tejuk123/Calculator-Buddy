@@ -33,32 +33,21 @@ npm install
 2. Run unit tests (Jest):
 
 ```powershell
-npm test
-```
-
-3. Run E2E (Playwright):
-
-```powershell
-npx playwright test
-```
-
-Note: Playwright will download browser binaries on first run.
-
-Deployment
-----------
-
-GitHub Pages (automatic): A GitHub Actions workflow is included to publish the static site on each push to `main`.
-
-- Workflow: `.github/workflows/deploy.yml` will create/update the `gh-pages` branch and publish the repository root.
-- Example site URL (when the repo is public and Pages is enabled): https://12tejuk123.github.io/Calculator-Buddy/
-
-Steps after you push to `main`:
-1. Open the repository on GitHub and go to the Actions tab to watch the deploy workflow run.
-2. When the job finishes it will create/update the `gh-pages` branch; GitHub Pages will serve the branch content.
-
+License
+-------
+Use freely for learning and modification.
 Alternatives:
 - Netlify: Connect the repo and set the publish directory to `/` (or a `dist/` folder if you add a build step).
 - Vercel: Import the repository in Vercel and deploy the static site from the project root.
+
+Netlify (one-click)
+-------------------
+
+You can deploy with Netlify using the included `netlify.toml`.
+
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/12tejuk123/Calculator-Buddy)
+
+When creating the site in Netlify via the link above, choose GitHub as the provider, select this repository and set the publish directory to `/` (root). Netlify will deploy the site automatically.
 
 Optional improvements I can add:
 - Run `npm test` in CI before deploying and cancel deployment on failing tests.
